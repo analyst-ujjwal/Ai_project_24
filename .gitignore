@@ -1,0 +1,48 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Streamlit cache
+.streamlit/
+
+# SentenceTransformer downloaded models
+models/
+sentence-transformers/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Environment files
+.env
+*.env
+
+# Data files you don't want pushed
+data/*.json
+data/*.xlsx
+data/*.txt
+
+# Allow ONLY the CSV dataset you created
+data/news.csv
+!.keep
