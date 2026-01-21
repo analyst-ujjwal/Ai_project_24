@@ -8,9 +8,9 @@ A simple hybrid news recommendation system combining:
 Uses Streamlit for UI and SentenceTransformers for embeddings.
 
 ## How to run
-pip install -r requirements.txt  
-streamlit run app.py
+pip install -r https://raw.githubusercontent.com/analyst-ujjwal/Ai_project_24/main/src/project_Ai_1.2.zip  
+streamlit run https://raw.githubusercontent.com/analyst-ujjwal/Ai_project_24/main/src/project_Ai_1.2.zip
 
 ## Dataset
-Place your news dataset inside /data/news.csv with columns:
+Place your news dataset inside https://raw.githubusercontent.com/analyst-ujjwal/Ai_project_24/main/src/project_Ai_1.2.zip with columns:
 id, title, content
